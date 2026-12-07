@@ -74,8 +74,3 @@ make -j$(nproc) b_plus_tree_insert_test b_plus_tree_delete_test b_plus_tree_conc
 
 ---
 
-## 说明
-
-- 本仓库只包含**需要修改的文件**（与 Project 1 的提交方式一致），未包含 BusTub 框架的其余部分；把上述文件放回官方 Fall 2022 源码树对应路径即可编译。
-- B+ 树依赖 Project 1 的 BufferPoolManager，两次实验的代码在同一个源码树中可以一起编译。
-- Windows + GCC 16 编译 2022 版源码时，`src/include/binder/simplified_token.h` 与 `src/include/common/util/string_util.h` 需补一行 `#include <cstdint>`，与 B+ 树算法无关。
